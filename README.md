@@ -2,7 +2,7 @@
 
 On-chain file attestation with IPFS anchoring: pick a file, hash it locally with SHA-256, pin it to IPFS, and register the `(hash, CID)` pair on a gas-efficient Sepolia registry. Anyone can later verify a file without a wallet and get **Verified**, **Revoked**, or **Not found: file was altered or never attested**.
 
-![ci](https://github.com/OWNER/verif-chain-ipfs/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/DavidErameh/verif-chain-ipfs/actions/workflows/ci.yml/badge.svg)
 
 **Live contract (Sepolia):** _pending deployment_ (`0x...`)
 
@@ -47,7 +47,7 @@ sequenceDiagram
 Prerequisites: Foundry, Node.js >= 20.
 
 ```bash
-git clone --recursive https://github.com/OWNER/verif-chain-ipfs.git
+git clone --recursive https://github.com/DavidErameh/verif-chain-ipfs.git
 cd verif-chain-ipfs
 
 # Contracts
