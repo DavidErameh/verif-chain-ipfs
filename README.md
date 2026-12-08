@@ -72,7 +72,20 @@ VITE_PINATA_JWT=...                 # optional; pinning is disabled when empty
 
 ## Gas report
 
-_Pending: filled from `forge test --gas-report`._
+From `forge test --gas-report` (Solc 0.8.24, optimizer 200 runs, Cancun):
+
+| AttestationRegistry | Value |
+|---|---|
+| Deployment cost | 453,573 gas |
+| Deployment size | 1,880 bytes |
+
+| Function | Min | Avg | Median | Max | # Calls |
+|---|---|---|---|---|---|
+| `register` | 24,555 | 103,711 | 115,892 | 138,809 | 523 |
+| `revoke` | 23,766 | 24,117 | 24,150 | 29,049 | 263 |
+| `verify` | 5,677 | 7,988 | 5,950 | 12,480 | 260 |
+
+Coverage of `AttestationRegistry.sol`: **100% lines (17/17), 100% statements (18/18), 100% branches (5/5), 100% functions (3/3)**.
 
 ## Gas optimization notes
 
