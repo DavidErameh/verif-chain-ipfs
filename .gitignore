@@ -1,0 +1,9 @@
+.env
+.env.local
+node_modules/
+dist/
+contracts/out/
+cache/
+broadcast/
+coverage/
+lcov.info
