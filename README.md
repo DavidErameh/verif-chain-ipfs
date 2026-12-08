@@ -67,7 +67,7 @@ The app reads its configuration from `app/.env.local`:
 ```bash
 VITE_REGISTRY_ADDRESS=0x...
 VITE_SEPOLIA_RPC_URL=https://...   # optional; defaults to a public RPC
-VITE_PINATA_JWT=...                 # optional; pinning is disabled when empty
+VITE_PINATA_JWT=                     # optional; pinning is disabled when empty
 ```
 
 ## Gas report
