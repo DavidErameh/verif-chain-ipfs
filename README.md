@@ -85,7 +85,13 @@ From `forge test --gas-report` (Solc 0.8.24, optimizer 200 runs, Cancun):
 | `revoke` | 23,766 | 24,117 | 24,150 | 29,049 | 263 |
 | `verify` | 5,677 | 7,988 | 5,950 | 12,480 | 260 |
 
-Coverage of `AttestationRegistry.sol`: **100% lines (17/17), 100% statements (18/18), 100% branches (5/5), 100% functions (3/3)**.
+Coverage of `AttestationRegistry.sol` (via `forge coverage --ir-minimum --report summary`): **100.00% lines (17/17), 100.00% statements (18/18), 100.00% branches (5/5), 100.00% functions (3/3)** (`73.91%` total lines including `Deploy.s.sol`).
+
+### Verified Test Metrics
+
+- **Unit tests:** `9` passing
+- **Fuzz tests:** `2` passing (`1,000` runs each)
+- **Invariant tests:** `0`
 
 ## Gas optimization notes
 
